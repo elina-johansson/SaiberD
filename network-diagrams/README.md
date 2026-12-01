@@ -56,6 +56,14 @@ Two firewall components, SBD-FW01 and SBD-FW02, are included in the planned arch
 
 A direct Ethernet connection between the Lenovo and MacBook is also planned.
 
+
+### Firewall Representation
+
+The router icons in the Packet Tracer diagram represent planned firewall components (SBD-FW01 and SBD-FW02).
+
+They are used to illustrate the network architecture and do not represent fully configured or operational firewalls.
+
+
 ---
 
 ## Current Status
