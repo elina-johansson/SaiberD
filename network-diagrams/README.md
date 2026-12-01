@@ -12,6 +12,14 @@ This folder contains the network design for my SaiberD cybersecurity lab.
 
 The network topology was created using Cisco Packet Tracer and represents the planned lab environment across two physical computers.
 
+
+### Network Topology
+
+![SaiberD Network Topology](network-topology.png)
+
+The diagram shows the planned network architecture across the Lenovo Hyper-V and MacBook VMware Fusion environments.
+
+
 ---
 
 ## Lenovo – Hyper-V
