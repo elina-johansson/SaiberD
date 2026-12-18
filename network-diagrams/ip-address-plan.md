@@ -1,7 +1,7 @@
 
 # SaiberD – IP Address Plan
 
-**Version:** 0.1  
+**Version:** 0.2  
 **Status:** Work in progress  
 **Project:** SaiberD Cybersecurity Lab
 
@@ -83,10 +83,10 @@ Additional addresses will be documented as the environment develops.
 
 ## Firewall and Gateway Planning
 
-Two planned firewall components are represented in the network topology:
+Two firewall components are represented in the network topology:
 
-- **SBD-FW01:** Lenovo / Hyper-V environment
-- **SBD-FW02:** MacBook / VMware Fusion environment
+- **SBD-FW01:** OPNsense 26.7 – Lenovo / Hyper-V (Installed, configuration pending).
+- **SBD-FW02:** Debian ARM64 / nftables – MacBook / VMware Fusion (Planned).
 
 Router icons are used as placeholders in Cisco Packet Tracer.
 
@@ -160,19 +160,23 @@ Before a network segment is considered operational, the following checks should 
 
 ## Current Status
 
-This document describes the initial addressing plan for SaiberD.
+OPNsense 26.7 has been installed on the Lenovo host.
 
-Some network components exist as logical representations in Cisco Packet Tracer, while others are being implemented in virtual environments.
+VMware Fusion has been upgraded to 26H2 on the MacBook.
 
-The documentation will be updated as devices are configured, tested and verified.
+The virtual networks vmnet2 and vmnet3 have been configured with NAT and host connectivity disabled.
 
+The Debian ARM64 firewall implementation is planned.
+
+IP assignments, routing, firewall rules and network isolation remain pending verification.
 ---
 
 ## Related Documentation
 
 - [Network Design](README.md)
-- [Network Topology](network-topology.png)
+- [Network Topology](network-topology_v2.png)
 - [Packet Tracer File](SaiberD_Network_01.pkt)
+- [Technical Report 001](../reports/2026-12-18-firewall-and-network-setup.md)
 
 ---
 
