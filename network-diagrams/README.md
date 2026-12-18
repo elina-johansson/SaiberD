@@ -1,7 +1,7 @@
 
 # SaiberD – Network Design
 
-**Version:** 0.1  
+**Version:** 0.2  
 **Status:** Work in progress
 
 ---
@@ -15,9 +15,9 @@ The network topology was created using Cisco Packet Tracer and represents the pl
 
 ### Network Topology
 
-![SaiberD Network Topology](network-topology.png)
+![SaiberD Network Topology](network-topology_v2.png)
 
-The diagram shows the planned network architecture across the Lenovo Hyper-V and MacBook VMware Fusion environments.
+The diagram shows the implemented and planned network architecture across the Lenovo Hyper-V and MacBook VMware Fusion environments.
 
 
 ---
